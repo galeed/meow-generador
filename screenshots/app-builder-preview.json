@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Meow Generador App",
+      "hasCanvas": false,
+      "bodyTextLen": 2016,
+      "bodyTextHash": "88c80837ad1f671a98338604f476aa307eeb8b9b97ac00acfd44d13f865e0f25",
+      "bodyTextPrefix": "meow@generador — MEOW GENERADOR APP TUI_ENGINE · paleta / ascii ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Meow Generador App",
+      "hasCanvas": false,
+      "bodyTextLen": 1962,
+      "bodyTextHash": "1d0261da02b71425136c685292a2f4088d77eb2b78a230995d2598dd4948b5b5",
+      "bodyTextPrefix": "meow@generador — MEOW GENERADOR APP root@meow-lab:~$ ./generador",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

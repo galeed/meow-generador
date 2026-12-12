@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Meow Generador">
+  <rect width="32" height="32" rx="6" fill="#0A120B"/>
+  <path fill="#00FF66" d="M4 20 L10 3 L16 15 L22 3 L28 20 L28 25 Q16 31 4 25 Z"/>
+  <path fill="#0A120B" d="M8 18 L10 10 L12.5 18 Z"/>
+  <path fill="#0A120B" d="M19.5 18 L22 10 L24 18 Z"/>
+  <path fill="#E8873A" d="M16 18.5 L12 25 L20 25 Z"/>
+  <rect x="22.5" y="21" width="3" height="3.5" fill="#00FFCC"/>
+</svg>
